@@ -7,10 +7,11 @@ says so.
 
 | Actor | What it returns | Per 1,000 results | Example code |
 | --- | --- | --- | --- |
+| [ALDI Scraper: Australia Groceries, Unit Prices, Special Buys](https://apify.com/v0iddo/aldi-au-scraper) | ALDI scraper for ALDI Australia groceries by search word, category, offer list or Special Buys date: name, brand, pac... | $0.50 |  |
 | [Alibaba Scraper](https://apify.com/v0iddo/alibaba-scraper) | Alibaba scraper for Alibaba.com product offers by keyword: price range, minimum order, image and link, and the suppli... | $0.75 | [code](https://github.com/voidd0/alibaba-scraper) |
 | [Alibaba Supplier Shortlist by Price, MOQ and Trust](https://apify.com/v0iddo/alibaba-supplier-shortlist) | Alibaba supplier shortlist for each product you name: Alibaba.com suppliers ranked and scored on price against the ma... | $490.00 |  |
 | [AliExpress Scraper: Prices, Sold Counts](https://apify.com/v0iddo/aliexpress-scraper) | AliExpress scraper for search results as product rows: product ID, title, sale price, discount, original price where... | $1.50 | [code](https://github.com/voidd0/aliexpress-scraper) |
-| [All Jobs Scraper](https://apify.com/v0iddo/all-jobs-scraper) | All jobs scraper: one run over the job boards we read for a country, or over company career sites on Greenhouse, Leve... | $1.36 | [code](https://github.com/voidd0/all-jobs-scraper) |
+| [All Jobs Scraper](https://apify.com/v0iddo/all-jobs-scraper) | All jobs scraper: one run over the job boards we read for a country, or over company career sites on Greenhouse, Leve... | $1.00 | [code](https://github.com/voidd0/all-jobs-scraper) |
 | [Amazon Bestsellers Scraper: New Releases](https://apify.com/v0iddo/amazon-bestsellers-scraper) | Scrape Amazon.com Best Sellers and New Releases lists by category link: rank, ASIN, title, price, star rating, rating... | $1.00 |  |
 | [Amazon Product Scraper: Details, ASIN, Price, Sales Rank](https://apify.com/v0iddo/amazon-product-scraper) | Scrape Amazon.com product pages from ASINs or links: title, brand, price, list price, rating, ratings count, stock st... | $4.99 | [code](https://github.com/voidd0/amazon-product-details-scraper) |
 | [Android App Metadata Scraper: Google Play Details, Ratings](https://apify.com/v0iddo/google-play-app-metadata) | Snapshot Android app metadata from Google Play for any package name, in any country. | $0.50 |  |
@@ -53,6 +54,7 @@ says so.
 | [ForexFactory Economic Calendar Scraper](https://apify.com/v0iddo/forexfactory-economic-calendar) | Scrape the ForexFactory economic calendar into rows with date, time (ET), currency, impact level, event name, actual,... | $1.13 | [code](https://github.com/voidd0/forexfactory-economic-calendar) |
 | [Fotocasa Scraper: Spain Homes for Sale and Rent](https://apify.com/v0iddo/fotocasa-scraper) | Fotocasa scraper for property listings for sale or to rent across Spain: price, price drop, rooms, bathrooms, surface... | $0.77 |  |
 | [France Travail Scraper: Pole Emploi Jobs and Salaries](https://apify.com/v0iddo/francetravail) | France Travail scraper for francetravail.fr (ex Pole Emploi) job offers by job title, town, department or all of Fran... | $0.81 |  |
+| [FreeJobAlert Scraper: India Government Job Notifications](https://apify.com/v0iddo/freejobalert-scraper) | FreeJobAlert scraper for India's government job notifications: recruiting board and organization, post, number of pos... | $2.50 |  |
 | [Freelancer Jobs Scraper: Freelancer.com Projects](https://apify.com/v0iddo/freelancer-jobs-projects-scraper) | Scrape Freelancer.com job listings by skill: project title, description, average bid and whether it is hourly, bid co... | $0.09 |  |
 | [FreeWork Scraper: French IT Missions and Day Rates](https://apify.com/v0iddo/freework-scraper) | FreeWork scraper for French IT job postings and contractor missions: title, company, place, contract types, remote mo... | $1.70 |  |
 | [GeBIZ Scraper: Singapore Government Tenders and Awards](https://apify.com/v0iddo/gebiz-scraper) | GeBIZ scraper for Singapore government procurement: open tenders and quotations with agency, category, published and... | $2.00 |  |
@@ -76,7 +78,7 @@ says so.
 | [India Jobs Feed: Instahyre, Apna, Hirist, IIMJobs](https://apify.com/v0iddo/india-jobs-feed) | India jobs feed: one scraper run over Instahyre, Apna.co, Hirist, IIMJobs and Internshala. | $1.50 | [code](https://github.com/voidd0/india-jobs-feed) |
 | [Insider Trades Scraper: SEC EDGAR Form 4 by Ticker](https://apify.com/v0iddo/sec-form4-insider-trades) | Pull clean, parsed Form 4 insider trades from SEC EDGAR by ticker. | $1.70 |  |
 | [Instahyre Jobs Scraper](https://apify.com/v0iddo/instahyre-jobs-scraper) | Instahyre jobs scraper for India: title, company, locations, skills, experience in years, posting date, employment ty... | $0.82 | [code](https://github.com/voidd0/instahyre-jobs-scraper) |
-| [Internshala Scraper](https://apify.com/v0iddo/internshala-scraper) | Scrape internshala.com for internships and fresher jobs: title, company, location, stipend, duration, work-from-home... | $0.28 |  |
+| [Internshala Scraper](https://apify.com/v0iddo/internshala-scraper) | Scrape internshala.com for internships and fresher jobs: title, company, location, stipend, duration, work-from-home... | $0.26 |  |
 | [IrishJobs Scraper: IrishJobs.ie and Jobs.ie, Ireland Jobs](https://apify.com/v0iddo/irishjobs-scraper) | Scrape job postings from IrishJobs.ie and Jobs.ie in Ireland: title, company, town, county, salary in EUR with min, m... | $1.23 |  |
 | [JetBrains Marketplace Plugin Scraper](https://apify.com/v0iddo/jetbrains-marketplace-plugins) | Scrape JetBrains Marketplace plugins by numeric ID: name, vendor, rating, downloads, description, link, preview, family. | $1.00 |  |
 | [Jobs.ch & Jobup.ch Scraper: Swiss Jobs](https://apify.com/v0iddo/jobs-ch-scraper) | Scrape Swiss job postings from jobs.ch and jobup.ch: title, company, address, canton, workload percent, employment ty... | $0.90 |  |
@@ -89,10 +91,12 @@ says so.
 | [Lever Jobs API and Scraper: Job Postings by Company](https://apify.com/v0iddo/lever-public-jobs) | Lever jobs API and scraper. | $0.20 |  |
 | [Luma Event Scraper](https://apify.com/v0iddo/luma-event-scraper) | Luma event scraper for public event listings from luma.com city and calendar pages. | $2.38 |  |
 | [Made-in-China.com Product Scraper](https://apify.com/v0iddo/made-in-china-scraper) | Made in China scraper for Made-in-China.com product search pages by keyword. | $1.44 | [code](https://github.com/voidd0/made-in-china-scraper) |
+| [Magneto365 Scraper: Colombia Jobs with Salaries](https://apify.com/v0iddo/magneto365-scraper) | Magneto365 scraper for job postings in Colombia: title, company, city, monthly salary range in COP, contract type, se... | $1.95 |  |
 | [meinestadt.de Jobs Scraper](https://apify.com/v0iddo/meinestadt-de-job-scraper) | Meinestadt.de job scraper for listings from jobs.meinestadt.de: search by job title and city or paste list pages. | $2.54 |  |
 | [Mercor Jobs Scraper: Expert Work with Hourly Rates and Hours](https://apify.com/v0iddo/mercor-jobs-scraper) | Mercor jobs scraper for the open listings of work.mercor.com: title, field, commitment, hourly rate from and to, hour... | $1.99 |  |
 | [Meteojob Scraper: French Jobs with Salaries](https://apify.com/v0iddo/meteojob-scraper) | Meteojob scraper for French job offers: title, company, salary from and to with its period, town, postcode, departmen... | $0.85 |  |
 | [MLB Daily Scoreboard Scraper](https://apify.com/v0iddo/mlb-daily-scoreboard-scraper) | Fetch MLB game scores from the official Stats API: game ID, teams, final score, R-H-E totals, inning-by-inning linesc... | $2.00 |  |
+| [Momo Scraper: Taiwan Prices, Stock, Sales, Ratings and Shops](https://apify.com/v0iddo/momo-scraper) | momo scraper for momoshop.com.tw in Taiwan: name, brand, price, list price, discount, member price, stock, total sale... | $1.45 |  |
 | [Moz Top 500 Scraper: Domain Rankings](https://apify.com/v0iddo/moz-scraper) | Scrape Moz's Top 500 Websites list: rank, root domain, DA score, and linking root domain count. | $5.52 |  |
 | [Myntra Product Scraper](https://apify.com/v0iddo/myntra-product-scraper) | Scrape Myntra category and search listing pages into product rows: product ID, name, brand, price, MRP, discount perc... | $2.29 |  |
 | [News Article Extractor: Full Text from Links and RSS](https://apify.com/v0iddo/news-scraper) | Extract news articles from any publisher. | $2.12 |  |
@@ -106,7 +110,7 @@ says so.
 | [openFDA Drug Recalls Scraper: Enforcement Reports](https://apify.com/v0iddo/openfda-drug-recalls) | Pull recent FDA drug recall actions. | $5.00 |  |
 | [PDF Text Extractor: PDF to Text, OCR for Scanned PDFs](https://apify.com/v0iddo/pdf-text-extractor) | Extract the text of PDF files page by page, as plain text or as Markdown with headings, bold, lists and paragraphs, r... | $3.82 |  |
 | [PeoplePerHour Job Scraper](https://apify.com/v0iddo/peopleperhour-job-scraper) | PeoplePerHour job scraper for freelance job listings from category pages, or the jobs that hold your search words: ti... | $0.85 | [code](https://github.com/voidd0/peopleperhour-job-scraper) |
-| [Poland Jobs Feed: Pracuj, JustJoin, No Fluff, RocketJobs](https://apify.com/v0iddo/poland-jobs-feed) | Poland jobs feed: one scraper run over Pracuj.pl, JustJoin.it, No Fluff Jobs and RocketJobs.pl. | $2.00 |  |
+| [Poland Jobs Feed: Pracuj, JustJoin, No Fluff, RocketJobs](https://apify.com/v0iddo/poland-jobs-feed) | Poland jobs feed: one scraper run over Pracuj.pl, JustJoin.it, No Fluff Jobs and RocketJobs.pl. | $2.00 | [code](https://github.com/voidd0/poland-jobs-feed) |
 | [Posh.vip Scraper: Events, Ticket Prices and Organizers](https://apify.com/v0iddo/posh-vip-scraper) | Posh.vip scraper for party, nightlife and social events in 15 US cities: title, local and UTC start, venue, city, low... | $2.55 |  |
 | [Pracuj.pl Job Alerts: New Offers to Slack, Telegram, Webhook](https://apify.com/v0iddo/pracuj-pl-job-alerts) | Watch pracuj.pl searches and get only new, changed or expired job offers, with salary and link, in one alert per run... | $2.00 |  |
 | [Pracuj.pl Salary Benchmark by Job Title and City](https://apify.com/v0iddo/pracuj-pl-salary-benchmark) | Get a salary benchmark for any job title from pracuj.pl postings in Poland: gross monthly median, quartiles and range... | $490.00 |  |
@@ -114,7 +118,7 @@ says so.
 | [PriceCharting Scraper: Game, Card and Collectible Prices](https://apify.com/v0iddo/pricecharting-product-scraper) | PriceCharting product scraper for video games, Pokemon and other trading cards, comics, coins, Funko Pops and LEGO: l... | $2.13 |  |
 | [Product Hunt Scraper: Daily Launches](https://apify.com/v0iddo/producthunt-launches-tracker) | Pull recent Product Hunt launches via the public Atom feed. | $1.00 |  |
 | [PyPI Scraper: Python Package Details and Stats](https://apify.com/v0iddo/pypi-package-tracker) | Snapshot PyPI package metadata using the public pypi.org/pypi/<pkg>/json endpoint. | $0.20 | [code](https://github.com/voidd0/pypi-scraper) |
-| [QR Code Generator (PNG and SVG)](https://apify.com/v0iddo/qr-code-generator) | Turn text or a URL into a crisp QR code as PNG or SVG, with size and error-correction control. | $2.24 |  |
+| [QR Code Generator (PNG and SVG)](https://apify.com/v0iddo/qr-code-generator) | Turn text or a URL into a crisp QR code as PNG or SVG, with size and error-correction control. | $2.55 |  |
 | [Rakuten Ichiba Listings Scraper](https://apify.com/v0iddo/rakuten-japan-listings-scraper) | Scrape Rakuten Ichiba search results into product rows: title, JPY price, shop name, review score, review count, Raku... | $1.28 |  |
 | [Rbauction Scraper: Ritchie Bros Heavy Equipment Auction Lots](https://apify.com/v0iddo/rbauction-scraper) | rbauction scraper for Ritchie Bros heavy equipment and truck auctions: make, model, year, hours or mileage, serial nu... | $1.80 |  |
 | [Reclame Aqui Scraper: Complaints and Company Reputation](https://apify.com/v0iddo/reclame-aqui-scraper) | Reclame Aqui scraper for Brazilian companies: every complaint with its title, full text, status, category, problem, p... | $8.50 |  |
@@ -143,7 +147,7 @@ says so.
 | [Talabat Scraper](https://apify.com/v0iddo/talabat-scraper) | Talabat scraper for restaurant listings by search term (cuisine or restaurant name, such as pizza) and country, or fr... | $0.71 |  |
 | [Tennis Scores and Results Scraper: ATP, WTA, Odds, Rankings](https://apify.com/v0iddo/tennis-scores-api) | Scrape tennis scores: ATP and WTA match results of any day with set by set scores, tiebreaks, winner and pre-match od... | $3.82 |  |
 | [TheFork Restaurant Reviews Scraper](https://apify.com/v0iddo/thefork-restaurant-reviews-scraper) | Scrape TheFork city listing pages into restaurant rows: name, cuisine, address, TheFork rating, review count, average... | $2.38 |  |
-| [TikTok Shop Scraper: Products, Prices, Units Sold, Shops](https://apify.com/v0iddo/tiktok-shop-product-scraper) | TikTok Shop product scraper for product pages in the United States from product links or IDs: title, price, original... | $2.29 | [code](https://github.com/voidd0/tiktok-shop-scraper) |
+| [TikTok Shop Scraper: Products, Prices, Units Sold, Shops](https://apify.com/v0iddo/tiktok-shop-product-scraper) | TikTok Shop product scraper for product pages in the US and the UK from product links or IDs: title, price, original... | $2.29 | [code](https://github.com/voidd0/tiktok-shop-scraper) |
 | [Time Zone Converter: IANA Zones, DST, Offsets, Batch](https://apify.com/v0iddo/time-zone-converter) | Convert a date and time between IANA time zones with exact daylight-saving handling, inspect a zone's offset and tran... | $1.17 |  |
 | [Transentreprise Scraper: Businesses for Sale in France](https://apify.com/v0iddo/transentreprise-scraper) | Transentreprise scraper for businesses for sale in France: every offer of the CCI and CMA marketplace with asking pri... | $2.00 |  |
 | [Truth Social Scraper](https://apify.com/v0iddo/truth-social-scraper) | Truth Social scraper for public posts from accounts via the public REST API. | $1.70 |  |
@@ -155,7 +159,7 @@ says so.
 | [We Work Remotely Jobs Scraper](https://apify.com/v0iddo/weworkremotely-jobs-scraper) | WeWorkRemotely jobs scraper for remote job listings from weworkremotely.com by category or keyword. | $0.85 | [code](https://github.com/voidd0/weworkremotely-jobs-scraper) |
 | [Website Content Crawler](https://apify.com/v0iddo/website-content-crawler) | Crawls any public website from a start URL, follows internal links up to a set depth, and extracts title, breadcrumbs... | $2.29 | [code](https://github.com/voidd0/website-content-crawler) |
 | [Website Screenshot Generator: URL to PNG, JPEG or WEBP](https://apify.com/v0iddo/url-screenshot) | Capture a public web page as a PNG, JPEG or WEBP image: any viewport size, full page, retina scaling, optional cookie... | $3.10 | [code](https://github.com/voidd0/website-screenshot-generator) |
-| [Wellfound Jobs Scraper: Salary, Equity, Stage](https://apify.com/v0iddo/wellfound-jobs-scraper) | Scrape startup jobs from Wellfound (AngelList Talent) by role and location, remote jobs or any search page: title, sa... | $0.50 |  |
+| [Wellfound Jobs Scraper: Salary, Equity, Stage](https://apify.com/v0iddo/wellfound-jobs-scraper) | Wellfound jobs scraper for startups (AngelList Talent) by role and location, remote jobs or a search page: title, sal... | $0.50 |  |
 | [WHOIS Domain Lookup: Registrar, Age, Expiry, Name Servers](https://apify.com/v0iddo/whois-domain-lookup) | WHOIS lookup for any domain: registrar, creation and expiry dates, domain age, days to expiry, name servers, status a... | $2.29 |  |
 | [Workday Jobs Scraper: Salary, Dates, Remote](https://apify.com/v0iddo/workday-jobs-scraper) | Collect every open job from any Workday careers site (myworkdayjobs.com): title, location, country, remote or on site... | $0.90 |  |
 | [World Bank Tenders Scraper: Bids, Awards and Winning Bidders](https://apify.com/v0iddo/world-bank-tenders-scraper) | World Bank tenders scraper for procurement notices of World Bank projects in 150 countries: open invitations for bids... | $2.40 |  |
@@ -164,7 +168,7 @@ says so.
 | [Yahoo Finance Scraper](https://apify.com/v0iddo/yahoo-finance-scraper) | Yahoo Finance scraper for stocks, ETFs, indexes, crypto and currencies: quotes and key statistics (price, market cap,... | $0.85 | [code](https://github.com/voidd0/yahoo-finance-scraper) |
 | [Zillow Search Scraper: Homes for Sale, Rent and Sold](https://apify.com/v0iddo/zillow-scraper) | Zillow scraper for homes for sale, rentals and recently sold properties from search results: price, address, beds, ba... | $1.50 | [code](https://github.com/voidd0/zillow-search-scraper) |
 
-156 Actors. Start any of them from its page with the example input that is already filled in, or run it with
+160 Actors. Start any of them from its page with the example input that is already filled in, or run it with
 your API token from [Console > Settings > Integrations](https://console.apify.com/settings/integrations).
 
 Made by [vøiddo](https://voiddo.com/?src=gh). MIT for the code in this repository.
